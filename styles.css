@@ -410,6 +410,7 @@ dialog[open]::backdrop { animation: fade .35s ease-out; }
   rotate: -1.5deg;
 }
 .note-tip:empty { display: none; }
+.note-text:empty { display: none; }
 
 .actions { margin-top: 1.6rem; display: flex; }
 .actions.two { gap: .75rem; }

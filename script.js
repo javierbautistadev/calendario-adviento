@@ -247,7 +247,7 @@
     $("note-emoji").textContent = c.d.emoji;
     $("note-day").textContent = `${day} de diciembre`;
     $("card-title").textContent = c.d.title;
-    $("note-text").textContent = c.d.text;
+    $("note-text").textContent = c.d.text || "";
     $("note-tip").textContent = c.d.tip || "";
     syncDoneBtn();
     dialog.showModal();
